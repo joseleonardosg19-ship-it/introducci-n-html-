@@ -1,0 +1,104 @@
+body {
+    background: #57C785;
+    background: linear-gradient(90deg, rgba(87, 199, 133, 1) 0%, rgba(83, 145, 237, 1) 100%);
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Logo y título */
+.logo {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    background: #6ECDB5;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+}
+
+.logo-text {
+    font-size: 40px;
+    font-weight: 600;
+    color: #2F4156;
+}
+
+/* Contenedor Login */
+.login-box {
+    margin-top: 40px;
+    background: white;
+    border: 2px solid #6ECDB5;
+    border-radius: 12px;
+    width: 330px;
+    padding: 30px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+    color: #2F4156;
+    font-weight: 600;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #2F4156;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1.8px solid #6ECDB5;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Botón */
+.btn {
+    width: 100%;
+    background: #6ECDB5;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #5fbba4;
+}
+
+/* Enlace registro */
+.register {
+    margin-top: 18px;
+    font-size: 15px;
+}
+
+.register a {
+    color: #6ECDB5;
+    text-decoration: none;
+    font-weight: 600;
+}
